@@ -1,0 +1,14 @@
+{
+  "hooks": {
+    "Stop": [
+      {
+        "hooks": [
+          {
+            "type": "prompt",
+            "prompt": "Before ending this session, run /update-docs to reflect on what was done and update the documentation. This helps future developers (including yourself) understand the codebase better.\n\nReview what was difficult during this session, what context you needed, and update AGENTS.md and .agents/resources/ accordingly."
+          }
+        ]
+      }
+    ]
+  }
+}
